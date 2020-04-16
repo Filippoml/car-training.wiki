@@ -1,1 +1,33 @@
-Welcome to the car-training wiki!
+HOME 
+Introduction
+The prototype that I decided to develop is based on artificial Intelligence and machine learning using Unity’s MLAgents (https://github.com/Unity-Technologies/ml-agents), which is an open-source Unity plugin that enables games and simulations to serve as environments for training intelligent agents.
+Before making this project, I didn’t have any experience about machine learning, so it was a bit challenging for me to understand the theory about it and the integration of the MLAgents with Unity.
+Using the MLAgents Toolkit, agents can be trained using reinforcement learning, imitation learning, neuro evolution or other machine learning methods through a simple-to-use Python API. 
+I decided to use the reinforcement learning method for this project which works on a simple principle:
+the brain will learn by continuously changing its behavior, trying different things to maximize its rewards, and to minimize its punishments.
+I set the CarAgent to be rewarded in three different ways: rewarding the agent a very small amount (0.001) while it is moving forward, rewarding the agent when it reaches a checkpoint (10 * checkpoints reached) and rewarding the agent with a large amount when it reaches the end (50). Finally, the CarAgent is only punished when it touches a wall (-20).
+
+Comparing
+The purpose of this project is to demonstrate that the more time an agent is trained, the more accurate it will be to follow the road.
+For this test, 3 trainings have been completed with 3 different number of steps: respectively 80k (green), 165k (blue) and 250k (red). 
+This graph shows the relation between the number of steps and the cumulative rewards. As can be seen the red one is the higher because it’s the agents that has been trained for more time.
+
+
+
+ The other first graph shows the relation between the number of steps and the number of penalties for a bad prediction. It is evident that the more an agent gets trained the smaller number of bad predictions it does. 
+
+
+To have prove even more that I compared the training of 10 minutes and the training of 30 minutes for 5 minutes for 4 times on Unity to see how many times the agents would fail colliding with the wall. The table underneath shows the average data of the 4 tests.
+ 
+
+	Avatar10Mins	Avatar30Mins
+Fails (Avg)
+5 mins	
+106 fails	
+40 fails
+
+Example of usage of MLAgents (https://www.youtube.com/watch?v=VMp6pq6_QjI)
+One cool example of usage of MLAgents that I found online was about teaching one agent how to park in a 3D physics simulation using the deep reinforcement learning (Proximal Policy Optimization (PPO) algorithm)
+ 
+The AI starts off with random behaviour, i.e. the Neural Network is initialized with random weights. It then gradually learns to solve the task by reacting to environment feedback accordingly. The environment tells the AI whether it is doing good or bad with positive or negative reward signals.
+ 
