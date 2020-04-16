@@ -21,7 +21,7 @@ Because I wanted to prove even more that I compared the training of 10 minutes a
 
 ![](https://github.com/Filippoml/car-training/blob/master/Wiki/Table.PNG?raw=true)
 
-## another example of usage of MLAgents
+## Another example of usage of MLAgents
  (https://www.youtube.com/watch?v=VMp6pq6_QjI)
 One cool example of usage of MLAgents that I found online was about teaching one agent how to park in a 3D physics simulation using the deep reinforcement learning (Proximal Policy Optimization (PPO) algorithm)
  
