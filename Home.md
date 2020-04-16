@@ -1,5 +1,5 @@
 ## Introduction
-The prototype that I decided to develop is based on Artificial Intelligence and machine learning using [Unity's MLAgents](https://github.com/Unity-Technologies/ml-agents), which is an open-source Unity plugin that enables games and simulations to serve as environments for training intelligent agents.
+The prototype that I decided to develop is based on Artificial Intelligence and Machine Learning using [Unity's MLAgents](https://github.com/Unity-Technologies/ml-agents), which is an open-source Unity plugin that enables games and simulations to serve as environments for training intelligent agents.
 Before making this project, I didn’t have any experience with machine learning, so it was a bit challenging for me to understand the theory about it and the integration of the MLAgents with Unity.
 Using the MLAgents Toolkit, agents can be trained using reinforcement learning, imitation learning, neuroevolution or other machine learning methods through a simple-to-use Python API. 
 I decided to use the reinforcement learning method for this project which works on a simple principle:
