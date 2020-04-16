@@ -19,15 +19,12 @@ This other graph shows the relation between the number of steps and the number o
 To have prove even more that I compared the training of 10 minutes and the training of 30 minutes for 5 minutes for 4 times on Unity to see how many times the agents would fail colliding with the wall. The table underneath shows the average data of the 4 tests.
  
 
-	Avatar10Mins	Avatar30Mins
-Fails (Avg)
-5 mins	
-106 fails	
-40 fails
+![](https://github.com/Filippoml/car-training/blob/master/Wiki/Table.PNG?raw=true)
 
 ## Example of usage of MLAgents
  (https://www.youtube.com/watch?v=VMp6pq6_QjI)
 One cool example of usage of MLAgents that I found online was about teaching one agent how to park in a 3D physics simulation using the deep reinforcement learning (Proximal Policy Optimization (PPO) algorithm)
  
+![](https://github.com/Filippoml/car-training/blob/master/Wiki/Example.PNG?raw=true)
 The AI starts off with random behaviour, i.e. the Neural Network is initialized with random weights. It then gradually learns to solve the task by reacting to environment feedback accordingly. The environment tells the AI whether it is doing good or bad with positive or negative reward signals.
  
