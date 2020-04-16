@@ -12,8 +12,7 @@ For this test, 3 trainings have been completed with 3 different number of steps:
 ![](https://github.com/Filippoml/car-training/blob/master/Wiki/Graph1.PNG?raw=true)
 This graph shows the relation between the number of steps and the cumulative rewards. As can be seen the red one is the higher because it’s the agents that has been trained for more time.
 
-https://github.com/Filippoml/car-training/blob/master/Wiki/Graph2.PNG?raw=true
-
+![](https://github.com/Filippoml/car-training/blob/master/Wiki/Graph2.PNG?raw=true)
 This other graph shows the relation between the number of steps and the number of penalties for a bad prediction. It is evident that the more an agent gets trained the smaller number of bad predictions it does. 
 
 
