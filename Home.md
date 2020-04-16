@@ -10,13 +10,13 @@ I set the CarAgent to be rewarded in three different ways: rewarding the agent a
 The purpose of this project is to demonstrate that the more time an agent is trained, the more accurate it will be to follow the road.
 For this test, 3 trainings have been completed with 3 different numbers of steps: respectively 80k (green), 165k (blue) and 250k (red). 
 ![](https://github.com/Filippoml/car-training/blob/master/Wiki/Graph1.PNG?raw=true)
-This graph shows the relation between the number of steps and the cumulative rewards. As can be seen, the red one is higher because it’s the agents that have been trained for more time.
+This graph shows the relation between the number of steps and the cumulative rewards. As can be seen, the red one is higher and it’s the agents that have been trained for more time.
 
 ![](https://github.com/Filippoml/car-training/blob/master/Wiki/Graph2.PNG?raw=true)
 This other graph shows the relation between the number of steps and the number of penalties for a bad prediction. It is evident that the more an agent gets trained the smaller number of bad predictions it does. 
 
 
-Because I wanted to prove even more that I compared the training of 10 minutes and the training of 30 minutes for 5 minutes for 4 times on Unity to see how many times the agents would fail, colliding with the wall. The table underneath shows the average data of the 4 tests.
+Because I wanted to prove even more that I compared the training of 10 minutes and the training of 30 minutes for 5 minutes for 4 times on Unity to see how many times the agents would fail, colliding with the wall. The table underneath shows the average data of the 4 tests and demonstrates that the longer training has less hits. 
  
 
 ![](https://github.com/Filippoml/car-training/blob/master/Wiki/Table.PNG?raw=true)
