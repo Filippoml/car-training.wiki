@@ -9,6 +9,7 @@ I set the CarAgent to be rewarded in three different ways: rewarding the agent a
 ## Comparing
 The purpose of this project is to demonstrate that the more time an agent is trained, the more accurate it will be to follow the road.
 For this test, 3 trainings have been completed with 3 different number of steps: respectively 80k (green), 165k (blue) and 250k (red). 
+![](https://github.com/Filippoml/car-training/blob/master/Wiki/Graph1.PNG?raw=true)
 This graph shows the relation between the number of steps and the cumulative rewards. As can be seen the red one is the higher because it’s the agents that has been trained for more time.
 
 
