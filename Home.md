@@ -36,7 +36,7 @@ https://github.com/Unity-Technologies/ml-agents/tree/master/docs
 
 ### How to set-up MLAgents
 
-https://www.youtube.com/watch?v=p7YO3uNJvV4
+https://www.youtube.com/watch?v=p7YO3uNJvV4  
 https://www.youtube.com/watch?v=2wc5gttJ9Oc
 
 ### How to work with MLAgents
