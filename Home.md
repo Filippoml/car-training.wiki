@@ -22,7 +22,7 @@ Because I wanted to prove even more that I compared the training of 10 minutes a
 ![](https://github.com/Filippoml/car-training/blob/master/Wiki/Table.PNG?raw=true)
 
 ## Another [example](https://www.youtube.com/watch?v=VMp6pq6_QjI) of usage of MLAgents
-One cool example of usage of MLAgents that I found online was about teaching one agent how to park in a 3D physics simulation using the deep reinforcement learning (Proximal Policy Optimization (PPO) algorithm)
+One cool example of usage of MLAgents that I found online was about teaching one agent how to park in a 3D physics simulation using the deep reinforcement learning (Proximal Policy Optimization (PPO) algorithm).
  
 ![](https://github.com/Filippoml/car-training/blob/master/Wiki/Example.PNG?raw=true)
 The AI starts off with random behavior, i.e. the Neural Network is initialized with random weights. It then gradually learns to solve the task by reacting to environment feedback accordingly. The environment tells the AI whether it is doing good or bad with positive or negative reward signals.
