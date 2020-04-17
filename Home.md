@@ -28,3 +28,19 @@ One cool example of usage of MLAgents that I found online was about teaching one
 ![](https://github.com/Filippoml/car-training/blob/master/Wiki/Example.PNG?raw=true)
 The AI starts off with random behavior, i.e. the Neural Network is initialized with random weights. It then gradually learns to solve the task by reacting to environment feedback accordingly. The environment tells the AI whether it is doing good or bad with positive or negative reward signals.
  
+## Learning Sources
+
+### MLAgents Documentation
+
+https://github.com/Unity-Technologies/ml-agents/tree/master/docs
+
+### How to set-up MLAgents
+
+https://www.youtube.com/watch?v=p7YO3uNJvV4
+https://www.youtube.com/watch?v=2wc5gttJ9Oc
+
+### How to work with MLAgents
+
+https://www.youtube.com/watch?v=axF_nHHchFQ
+https://www.youtube.com/watch?v=_YsHcGrM4XI
+https://www.youtube.com/watch?v=kl6BeKPfADA
