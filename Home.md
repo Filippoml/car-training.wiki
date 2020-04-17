@@ -4,7 +4,7 @@ Before making this project, I didn’t have any experience with machine learning
 Using the MLAgents Toolkit, agents can be trained using reinforcement learning, imitation learning, neuroevolution or other machine learning methods through a simple-to-use Python API. 
 I decided to use the reinforcement learning method for this project which works on a simple principle:
 the brain will learn by continuously changing its behavior, trying different things to maximize its rewards and to minimize its punishments.
-I set the CarAgent to be rewarded in three different ways: rewarding the agent a very small amount (0.001) while it is moving forward, rewarding the agent when it reaches a checkpoint (10 * checkpoints reached) and rewarding the agent with a large amount when it reaches the end (50). Finally, the CarAgent is only punished when it touches a wall (-20).
+I set the CarAgent to be rewarded in three different ways: rewarding the agent a very small amount (0.001) while it is moving forward, rewarding the agent when it reaches a checkpoint (10 * checkpoints reached) and rewarding the agent with a large amount when it reaches the end (50). Finally, the CarAgent is only punished when it touches a wall (-100 * lesson_number).
 
 ## Comparing
 The purpose of this project is to demonstrate that the more time an agent is trained, the more accurate it will be to follow the road.
