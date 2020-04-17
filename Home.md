@@ -41,6 +41,6 @@ https://www.youtube.com/watch?v=2wc5gttJ9Oc
 
 ### How to work with MLAgents
 
-https://www.youtube.com/watch?v=axF_nHHchFQ
+https://www.youtube.com/watch?v=axF_nHHchFQ  
 https://www.youtube.com/watch?v=kl6BeKPfADA
 https://www.youtube.com/watch?v=_YsHcGrM4XI
