@@ -6,7 +6,7 @@ I decided to use the reinforcement learning method for this project which works 
 the brain will learn by continuously changing its behavior, trying different things to maximize its rewards and to minimize its punishments.
 I set the CarAgent to be rewarded in three different ways: rewarding the agent a very small amount (0.001) while it is moving forward, rewarding the agent when it reaches a checkpoint (10 * checkpoints reached) and rewarding the agent with a large amount when it reaches the end (50). Finally, the CarAgent is only punished when it touches a wall (-100 * lesson_number).
 
-## Comparing
+## Results Comparison
 The purpose of this project is to demonstrate that the more time an agent is trained, the more accurate it will be to follow the road.
 For this test, 3 trainings have been completed with 3 different numbers of steps: respectively 80k (green), 165k (blue) and 250k (red). 
 ![](https://github.com/Filippoml/car-training/blob/master/Wiki/Graph1.PNG?raw=true)
